@@ -1,4 +1,3 @@
-# Geometric Algebra in Python
 This document outlines the status of Geometric Algebra (GA) in Python. 
 
 ## Motivation 
