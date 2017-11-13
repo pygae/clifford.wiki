@@ -1,4 +1,4 @@
-This document outlines the status of Geometric Algebra (GA) in Python. 
+This document outlines the development of Geometric Algebra (GA) in Python. 
 
 ## Motivation 
 Argument to create yet another GA implementation. 
@@ -16,7 +16,11 @@ Currently, there is no suitable GA module in python which supports the explorato
 ## Desired Features
 
 1. Arbitrary GA's up to reasonable dimensions, like 10.
-2. Syntax must resemble math, not code. 
+2. Syntax must resemble math, not code. ie, 
+
+        v.rotate( Biv::xy * .25 ) # nope 
+        v = R*v*~R # yep 
+
 2. Should act like the rest of exploritory computing stack numpy/scipy/pandas
 2. Installable form PyPi and conda.  
 2. Performance. 8D GA's should no take 10s to instantiate. *need to spec this* 
@@ -28,7 +32,7 @@ A good outline of difficulties and methods to create GA implementation are made 
 Also, important is Pablo Colapinto's work  (available  [here](http://versor.mat.ucsb.edu/)).
 
 ## Existing/Related Modules 
-
+* [clifford](https://github.com/arsenovic/clifford) : this package!
 * [quaternion](https://github.com/moble/quaternion) : quaternion support for numpy. by  @moble 
 * [pyversor](https://github.com/tingelst/pyversor) : port of (python)[https://github.com/wolftype/versor] to python by @tinglest
 
