@@ -10,16 +10,16 @@ Why python?
 2. Python has scientific ecosystem (integration)
 2. Syntax can become readable, so code looks like the math.
 2. Python's performance problems are being solved.
+2. Distribution system is fantastic. 
 
 Currently, there is no suitable GA module in python which supports the exploratory computing paradigm, as is generally used by scientific python community. 
 
 ## Desired Features
 
 1. Arbitrary GA's up to reasonable dimensions, like 10.
-2. Syntax must resemble math, not code. ie, 
+2. Support syntax thats resemble math, not code. ie, 
 
-        v.rotate( Biv::xy * .25 ) # nope 
-        v = R*v*~R # yep 
+        v = R*v*~R 
 
 2. Should act like the rest of exploratory computing stack numpy/scipy/pandas
 2. Installable form PyPi and conda.  
@@ -38,6 +38,7 @@ Also, important is Pablo Colapinto's work  (available  [here](http://versor.mat.
 * [quaternion](https://github.com/moble/quaternion) : quaternion support for numpy. by  @moble 
 * [pyversor](https://github.com/tingelst/pyversor) : port of [versor](https://github.com/wolftype/versor) to python by @tinglest
 * [ganga.js](https://github.com/enkimute/ganja.js) : recent javascript library
+* [ga ] (https://github.com/institution/ga) : simple, pure-python implementation. hard to read.   
 
 ## Miscellaneous 
  * Chris Doran (@chrisjdoran) has made [arguments](https://web.archive.org/web/20111030110405/http://www.geomerics.com/downloads/agacse_doran_presentation.pdf) at AGACSE for using Haskel as an suitable language for GA. See https://github.com/ga , @lukeburns. an intersting feature which might be realizable in python is the lazy evaluation of objects (perhaps through use generators as return types).   
